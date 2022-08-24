@@ -5,7 +5,7 @@ La [noticia de la semana](https://www.nytimes.com/interactive/2018/03/20/us/self
 
 # Capacitación
 ## Armado del duckiebot
-Realizamos el armado del robot, de momento manejado a través de un control de X-Box.
+Realizamos el armado del robot, de momento manejado a través de un control de Xbox.
 En este proceso hubo algunos inconvenientes debidos principalmente a que el material instructivo no coincidía completamente con el equipamento que teníamos. Esto fue mitigado en gran parte por la presencia constante del equipo docente.
 
 ## Testeo del duckiebot
