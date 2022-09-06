@@ -12,4 +12,4 @@ Se habló nuevamente sobre el sistema _publisher-subscriber_ de ROS, explicando 
 # Actividad práctica
 La actividad práctica consistió en un test de manejo del duckiebot, donde se debió utilizar el trabajo de la capacitación anterior como base para implementar un nodo _subscriber-publisher_ que escuchase los controles del joystick y publicase indicaciones de movimiento (dirección lineal y angular). Además, cuando se apretase el botón B, se debían devolver a 0 todos los controles.
 
-Adicionalmente, implementamos una versión adicional donde los controles funcionaban de manera cuadrática respecto a las entradas desde el joystick.
+Adicionalmente, implementamos una versión adicional donde los controles respondían de manera cuadrática respecto a las entradas desde el joystick.
